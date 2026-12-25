@@ -1,8 +1,8 @@
 ---
 description: >-
-  In Python, Loop, Decision, and Function are three fundamental programming The
-  goal is to understand what each type stores, what operations it supports, how
-  it behaves, and how to use it in real progra
+  Loop, Decision, and Function are three fundamental programming The goal is to
+  understand what each type stores, what operations it supports, how it behaves,
+  and how to use real-time
 ---
 
 # python fundamentals part-2

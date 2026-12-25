@@ -34,19 +34,31 @@ description: >-
 {% endstep %}
 
 {% step %}
-### modules (practice)
+### File Handling
+
+
+{% endstep %}
+
+{% step %}
+### exception-handling
+
+
+{% endstep %}
+
+{% step %}
+### modules&#x20;
+
+
+{% endstep %}
+
+{% step %}
+### &#x20;Customer Modules
 
 
 {% endstep %}
 
 {% step %}
 ### Object-oriented programming&#x20;
-
-
-{% endstep %}
-
-{% step %}
-### Exceptions and files
 
 
 {% endstep %}
@@ -59,12 +71,6 @@ description: >-
 
 {% step %}
 ### Standard libraries
-
-
-{% endstep %}
-
-{% step %}
-### Software development skills
 
 
 {% endstep %}
