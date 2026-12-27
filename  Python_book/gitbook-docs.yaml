@@ -81,3 +81,16 @@ site:
           draft: true
           content:
             directory: ./python-tech-book
+    - type: section
+      key: section-7
+      title: Copy of Python-tech-Book
+      path: copy-of-python-tech-book
+      children:
+        - type: space
+          key: space-7
+          title: Copy of Python-tech-Book
+          path: copy-of-python-tech-book
+          default: true
+          draft: true
+          content:
+            directory: ./copy-of-python-tech-book
